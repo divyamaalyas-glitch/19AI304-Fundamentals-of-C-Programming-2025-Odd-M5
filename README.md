@@ -400,7 +400,8 @@ int main()
 }
 
 # Output:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/edf7b5d0-1078-49bf-9db3-34f0bfeccac0" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/930d4b2e-2ec1-4b96-8bf4-ec280d754d84" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
